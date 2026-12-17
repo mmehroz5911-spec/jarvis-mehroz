@@ -544,7 +544,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         isAlwaysListening = false
         speechRecognizer?.destroy()
         tts?.stop()
-        tts?.shutdown
+        tts?.shutdown()
       super.onDestroy()
     }
 }
